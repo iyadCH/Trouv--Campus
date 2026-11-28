@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Trouvé! — La plateforme des objets perdus et trouvés sur le campus.">
+  <title>Trouvé! — Archives du campus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#accueil" aria-label="Trouvé! — Accueil">
+      <img src="assets/trouve-logo.png" alt="Logo Trouvé!" onerror="this.style.display='none'">
+      <span class="brand-word">Trouvé<span>!</span></span>
+    </a>
+    <div class="institution">Université POLITEHNICA<br>de Bucarest</div>
+    <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+    <nav class="main-nav">
+      <a class="active" href="#accueil">Accueil</a>
+      <a href="#annonces" data-filter-link="perdu">Objets perdus</a>
+      <a href="#annonces" data-filter-link="trouve">Objets trouvés</a>
+      <a href="#apropos">À propos</a>
+    </nav>
+    <div class="account-actions">
+      <button class="button button-outline" data-auth="login">Se connecter</button>
+      <button class="button button-orange" data-auth="register">S'inscrire</button>
+    </div>
+  </header>
+
+  <main id="accueil">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">ARCHIVES DU CAMPUS</p>
+        <h1>Des objets égarés<br>retrouvent leur<br>propriétaire<span class="orange-dot">.</span></h1>
+        <p class="hero-intro">Signalez un objet ou retrouvez celui que vous avez perdu sur le campus.</p>
+        <div class="hero-note"><span class="note-rule"></span> UN SERVICE POUR LA COMMUNAUTÉ UNIVERSITAIRE</div>
+      </div>
+      <div class="hero-photo" role="img" aria-label="Bâtiment universitaire sur le campus">
+        <div class="photo-caption">CAMPUS / BUCAREST<br><strong>POLITEHNICA</strong></div>
+      </div>
+      <div class="archive-stamp" aria-label="Tampon Archives du campus">
+        <span class="stamp-top">OBJETS PERDUS</span><span class="stamp-icon">!</span>
+        <strong>Trouvé!</strong><span class="stamp-bottom">ET RETROUVÉS</span>
+      </div>
+      <div class="hero-index">COLLECTION<br><strong>01—26</strong></div>
+    </section>
+
+    <section class="search-section" aria-label="Recherche d'objets">
+      <form class="search-bar" id="searchForm">
+        <label class="search-field"><span class="sr-only">Rechercher un objet</span><span class="search-icon">⌕</span>
+          <input id="searchInput" type="search" placeholder="Rechercher un objet (ex. : sac, clé, portefeuille...)"></label>
+        <label class="location-field"><span class="pin-icon">⌖</span><span class="sr-only">Lieu</span>
+          <select id="locationSearch"><option value="">Tous les lieux</option><option>Bibliothèque centrale</option><option>Amphithéâtre B</option><option>Cafétéria</option><option>Bâtiment A</option></select></label>
+        <button class="button button-orange search-submit" type="submit">Rechercher <span>→</span></button>
+      </form>
+    </section>
+
+    <section class="catalogue" id="annonces">
+      <div class="catalogue-toolbar">
+        <div class="filter-group">
+          <span class="filter-label">Filtrer par :</span>
+          <button class="filter-chip selected" data-status="tous">Tous</button>
+          <button class="filter-chip" data-status="perdu">◈ Perdus</button>
+          <button class="filter-chip" data-status="trouve">✓ Trouvés</button>
+          <select id="categoryFilter" class="select-filter" aria-label="Catégorie"><option value="">Catégorie</option><option>Accessoires</option><option>Électronique</option><option>Sacs</option><option>Clés</option></select>
+          <select id="sortFilter" class="select-filter" aria-label="Trier les annonces"><option value="recent">Plus récents</option><option value="old">Plus anciens</option></select>
+        </div>
+        <div class="view-label">▦ GRILLE / 04</div>
+      </div>
+      <div class="catalogue-heading">
+        <div><p class="eyebrow">REGISTRE PUBLIC — MISE À JOUR RÉCENTE</p><h2>Derniers objets publiés<span class="orange-dot">.</span></h2></div>
+        <p class="result-count" id="resultCount">04 ENREGISTREMENTS</p>
+      </div>
+      <div class="listing-layout">
+        <aside class="archive-rail">
+          <div class="rail-number">01</div><p>PARCOURIR<br>LES OBJETS</p><div class="rail-line"></div>
+          <div class="rail-stat"><strong>128</strong><span>objets<br>signalés*</span></div>
+          <div class="rail-stat"><strong>76</strong><span>objets<br>retrouvés*</span></div>
+          <p class="rail-footnote">* DONNÉES DE<br>DÉMONSTRATION</p>
+        </aside>
+        <div class="listing-grid" id="listingGrid" aria-live="polite"></div>
+      </div>
+      <p class="demo-note">Les annonces présentées sont des exemples de démonstration. Les données réelles seront ajoutées lorsque le backend sera connecté.</p>
+    </section>
+
+    <section class="report-banner" id="apropos">
+      <div class="report-mark">+</div>
+      <div><p class="eyebrow">VOUS AVEZ TROUVÉ QUELQUE CHOSE ?</p><h2>Un objet attend peut-être son propriétaire.</h2>
+        <p>Connectez-vous pour publier une annonce et aider quelqu'un à retrouver son bien.</p></div>
+      <button class="button button-blue" data-auth="login">Signaler un objet <span>→</span></button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#accueil">Trouvé<span>!</span></a>
+    <p>Une initiative pour la communauté universitaire.</p>
+    <span>UNIVERSITÉ POLITEHNICA DE BUCAREST · GROUPE 1241FA</span>
+  </footer>
+
+  <dialog id="authDialog" class="auth-dialog">
+    <form method="dialog" class="dialog-close"><button aria-label="Fermer">×</button></form>
+    <p class="eyebrow">ESPACE MEMBRE</p><h2 id="dialogTitle">Se connecter</h2>
+    <p id="dialogText">La connexion sera disponible lorsque le système de comptes sera développé.</p>
+    <button class="button button-blue" id="dialogOk">Compris</button>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
