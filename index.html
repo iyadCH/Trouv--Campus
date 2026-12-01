@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Trouvé! — La plateforme des objets perdus et trouvés sur le campus.">
-  <title>Trouvé! — Archives du campus</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -20,7 +19,7 @@
     <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
     <nav class="main-nav">
       <a class="active" href="#accueil">Accueil</a>
-      <a href="#annonces" data-filter-link="perdu">Objets perdus</a>
+      <a href="#annonces" data-filter-link="perdu"> perdus</a>
       <a href="#annonces" data-filter-link="trouve">Objets trouvés</a>
       <a href="#apropos">À propos</a>
     </nav>
@@ -33,19 +32,17 @@
   <main id="accueil">
     <section class="hero">
       <div class="hero-copy">
-        <p class="eyebrow">ARCHIVES DU CAMPUS</p>
         <h1>Des objets égarés<br>retrouvent leur<br>propriétaire<span class="orange-dot">.</span></h1>
         <p class="hero-intro">Signalez un objet ou retrouvez celui que vous avez perdu sur le campus.</p>
-        <div class="hero-note"><span class="note-rule"></span> UN SERVICE POUR LA COMMUNAUTÉ UNIVERSITAIRE</div>
       </div>
-      <div class="hero-photo" role="img" aria-label="Bâtiment universitaire sur le campus">
-        <div class="photo-caption">CAMPUS / BUCAREST<br><strong>POLITEHNICA</strong></div>
+      <div class="hero-photo" role="img" aria-label="campus">
+
       </div>
       <div class="archive-stamp" aria-label="Tampon Archives du campus">
         <span class="stamp-top">OBJETS PERDUS</span><span class="stamp-icon">!</span>
         <strong>Trouvé!</strong><span class="stamp-bottom">ET RETROUVÉS</span>
       </div>
-      <div class="hero-index">COLLECTION<br><strong>01—26</strong></div>
+      <div class="hero-index">COLLECTION<br><strong>annee 2026</strong></div>
     </section>
 
     <section class="search-section" aria-label="Recherche d'objets">
@@ -79,16 +76,15 @@
           <div class="rail-number">01</div><p>PARCOURIR<br>LES OBJETS</p><div class="rail-line"></div>
           <div class="rail-stat"><strong>128</strong><span>objets<br>signalés*</span></div>
           <div class="rail-stat"><strong>76</strong><span>objets<br>retrouvés*</span></div>
-          <p class="rail-footnote">* DONNÉES DE<br>DÉMONSTRATION</p>
+          <p class="rail-footnote">Donnes<br>exemplaire</p>
         </aside>
         <div class="listing-grid" id="listingGrid" aria-live="polite"></div>
       </div>
-      <p class="demo-note">Les annonces présentées sont des exemples de démonstration. Les données réelles seront ajoutées lorsque le backend sera connecté.</p>
     </section>
 
     <section class="report-banner" id="apropos">
       <div class="report-mark">+</div>
-      <div><p class="eyebrow">VOUS AVEZ TROUVÉ QUELQUE CHOSE ?</p><h2>Un objet attend peut-être son propriétaire.</h2>
+      <div><h2>Un objet attend peut-être son propriétaire.</h2>
         <p>Connectez-vous pour publier une annonce et aider quelqu'un à retrouver son bien.</p></div>
       <button class="button button-blue" data-auth="login">Signaler un objet <span>→</span></button>
     </section>
@@ -97,7 +93,6 @@
   <footer class="site-footer">
     <a class="footer-brand" href="#accueil">Trouvé<span>!</span></a>
     <p>Une initiative pour la communauté universitaire.</p>
-    <span>UNIVERSITÉ POLITEHNICA DE BUCAREST · GROUPE 1241FA</span>
   </footer>
 
   <dialog id="authDialog" class="auth-dialog">

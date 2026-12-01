@@ -41,9 +41,9 @@ a { color: inherit; text-decoration: none; }
 .hero-copy h1 { font: 58px/.94 var(--serif); letter-spacing: -.8px; margin: 0 0 20px; max-width: 540px; }
 .orange-dot { color: var(--orange); }
 .hero-intro { max-width: 380px; font-size: 16px; line-height: 1.5; color: #424D62; }
-.hero-note { display: flex; align-items: center; gap: 10px; margin-top: 27px; font: 9px var(--mono); letter-spacing: .7px; }
+.hero-note { display: flex; align-items: center; gap: 10px; margin-top: 27px; font: 9px var(--serif); letter-spacing: .7px; }
 .note-rule { width: 32px; height: 2px; background: var(--orange); }
-.hero-photo { position: relative; min-height: 300px; margin: -36px 0 -24px; background: linear-gradient(90deg, rgba(21,35,59,.05), rgba(21,35,59,.05)), url("https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1200&q=85") center 48%/cover; clip-path: polygon(20% 0,100% 0,100% 100%,0 100%); }
+.hero-photo { position: relative; min-height: 300px; margin: -36px 0 -24px; background: linear-gradient(90deg, rgba(21,35,59,.05), rgba(21,35,59,.05)), url("assets/alegeri-upb.jpg") center 48%/cover; clip-path: polygon(20% 0,100% 0,100% 100%,0 100%); }
 .photo-caption { position: absolute; right: 18px; bottom: 18px; padding: 10px 13px; background: var(--paper-light); font: 9px/1.5 var(--mono); letter-spacing: .5px; }
 .photo-caption strong { font-size: 13px; }
 .archive-stamp { align-self: center; justify-self: end; width: 125px; height: 125px; border: 1px solid var(--blue); border-radius: 50%; display: flex; flex-direction: column; justify-content: center; align-items: center; color: var(--blue); transform: rotate(8deg); text-align: center; }
@@ -69,15 +69,15 @@ a { color: inherit; text-decoration: none; }
 .filter-chip, .select-filter { border: 1px solid #BDBBB4; background: transparent; padding: 9px 14px; color: var(--ink); font-size: 11px; font-weight: 700; cursor: pointer; }
 .filter-chip.selected { background: var(--blue); border-color: var(--blue); color: white; }
 .select-filter { min-width: 125px; }
-.view-label { font: 9px var(--mono); color: var(--blue); white-space: nowrap; }
+.view-label { font: 9px var(--serif); color: var(--blue); white-space: nowrap; }
 .catalogue-heading { display: flex; justify-content: space-between; align-items: end; padding: 28px 0 20px; }
-.catalogue-heading .eyebrow { margin-bottom: 8px; }
+.catalogue-heading .eyebrow { margin-bottom: 8px; font: var(--serif); }
 .catalogue-heading h2 { font: 37px/1 var(--serif); margin: 0; }
-.result-count { font: 9px var(--mono); color: var(--muted); }
+.result-count { font: 9px var(--serif); color: var(--muted); }
 .listing-layout { display: grid; grid-template-columns: 112px 1fr; gap: 25px; }
 .archive-rail { border-right: 1px solid var(--line); padding: 5px 18px 0 0; }
 .rail-number { color: var(--orange); font: 42px var(--serif); }
-.archive-rail > p { font: 9px/1.5 var(--mono); letter-spacing: .5px; }
+.archive-rail > p { font: 9px/1.5 var(--serif); letter-spacing: .5px; }
 .rail-line { height: 1px; background: var(--ink); margin: 17px 0; }
 .rail-stat { display: flex; flex-direction: column; gap: 3px; margin: 18px 0; }
 .rail-stat strong { color: var(--orange); font: 32px var(--serif); }
