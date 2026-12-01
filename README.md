@@ -36,19 +36,6 @@ Le frontend est en cours de développement.
 
 La première version comprend la page d'accueil, les cartes d'annonces, la recherche et les filtres. Pour le moment, les annonces affichées sont des exemples. La gestion des comptes, la publication des objets et la connexion à une base de données seront ajoutées dans les prochaines étapes.
 
-## Lancer le projet
-
-1. Cloner le dépôt :
-
-   ```bash
-   git clone https://github.com/VOTRE-NOM/trouve-campus.git
-   ```
-
-2. Ouvrir le dossier `trouve-campus` dans Visual Studio Code.
-
-3. Ouvrir `index.html` avec l'extension **Live Server**.
-
-Aucune installation supplémentaire n'est nécessaire pour cette version du frontend.
 
 ## Organisation des fichiers
 
